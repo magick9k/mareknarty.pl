@@ -1,0 +1,30 @@
+.menu-grupa {
+  display: flex;
+  justify-content: center; /* wyśrodkowuje w poziomie */
+  align-items: center;     /* wyśrodkowuje w pionie (w ramach kontenera) */
+  gap: 12px;               /* odstęp między przyciskami */
+  flex-wrap: wrap;         /* na małym ekranie zawija przyciski do kolejnego wiersza */
+}
+
+.przycisk {
+  padding: 6px 10px;
+  background-color: #2cbcff;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border-radius: 15px;
+}
+
+.linkPrzycisk {
+  padding: 8px 10px;
+  background-color: #2d3438;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.srodek-ekranu {
+  display: flex;
+  justify-content: center; /* środek w poziomie */
+  gap: 12px;
+  flex-wrap: wrap;
+}
